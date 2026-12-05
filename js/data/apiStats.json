@@ -20999,18 +20999,18 @@
   ],
   "liveFixtures": [],
   "meta": {
-    "day": "2026-12-04",
+    "day": "2026-12-05",
     "provider": "football-data.org",
     "infoFetchedAt": 1796401100202,
-    "rankingsFetchedAt": 1796426846526,
-    "fixturesFetchedAt": 1796426846829,
-    "standingsFetchedAt": 1796426847078,
-    "liveFetchedAt": 1796426847248,
-    "requestCount": 14,
+    "rankingsFetchedAt": 1796445599598,
+    "fixturesFetchedAt": 1796445599850,
+    "standingsFetchedAt": 1796445600035,
+    "liveFetchedAt": 1796445600176,
+    "requestCount": 4,
     "dailyLimit": 50,
-    "generatedAt": 1796426847253,
-    "fetchedAt": 1796426847248,
-    "nextRefreshAt": 1796426967248,
+    "generatedAt": 1796445600179,
+    "fetchedAt": 1796445600176,
+    "nextRefreshAt": 1796445720176,
     "warning": ""
   }
 }
