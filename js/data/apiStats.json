@@ -1680,13 +1680,6 @@
           "nationality": "Ghana"
         },
         {
-          "id": 175747,
-          "name": "Augustine Boakye",
-          "position": "Midfield",
-          "dateOfBirth": "2000-11-03",
-          "nationality": "Ghana"
-        },
-        {
           "id": 262187,
           "name": "Caleb Yirenkyi",
           "position": "Midfield",
@@ -1726,6 +1719,13 @@
           "name": "Kamal Deen Sulemana",
           "position": "Offence",
           "dateOfBirth": "2002-02-15",
+          "nationality": "Ghana"
+        },
+        {
+          "id": 175747,
+          "name": "Augustine Boakye",
+          "position": "Offence",
+          "dateOfBirth": "2000-11-03",
           "nationality": "Ghana"
         },
         {
@@ -20999,18 +20999,18 @@
   ],
   "liveFixtures": [],
   "meta": {
-    "day": "2026-12-15",
+    "day": "2026-12-16",
     "provider": "football-data.org",
-    "infoFetchedAt": 1797302989603,
-    "rankingsFetchedAt": 1797374828991,
-    "fixturesFetchedAt": 1797374829272,
-    "standingsFetchedAt": 1797374829422,
-    "liveFetchedAt": 1797374829546,
-    "requestCount": 10,
+    "infoFetchedAt": 1797415622091,
+    "rankingsFetchedAt": 1797415626344,
+    "fixturesFetchedAt": 1797415626624,
+    "standingsFetchedAt": 1797415626826,
+    "liveFetchedAt": 1797415627018,
+    "requestCount": 6,
     "dailyLimit": 50,
-    "generatedAt": 1797374829552,
-    "fetchedAt": 1797374829546,
-    "nextRefreshAt": 1797374949546,
+    "generatedAt": 1797415627027,
+    "fetchedAt": 1797415627018,
+    "nextRefreshAt": 1797415747018,
     "warning": ""
   }
 }
