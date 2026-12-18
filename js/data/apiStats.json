@@ -2765,13 +2765,6 @@
           "nationality": "England"
         },
         {
-          "id": 82140,
-          "name": "Morgan Rogers",
-          "position": "Midfield",
-          "dateOfBirth": "2002-07-26",
-          "nationality": "England"
-        },
-        {
           "id": 107330,
           "name": "Elliot Anderson",
           "position": "Midfield",
@@ -2825,6 +2818,13 @@
           "name": "Harry Kane",
           "position": "Offence",
           "dateOfBirth": "1993-07-28",
+          "nationality": "England"
+        },
+        {
+          "id": 82140,
+          "name": "Morgan Rogers",
+          "position": "Offence",
+          "dateOfBirth": "2002-07-26",
           "nationality": "England"
         },
         {
@@ -6430,13 +6430,6 @@
           "nationality": "Belgium"
         },
         {
-          "id": 142075,
-          "name": "Maxim De Cuyper",
-          "position": "Defence",
-          "dateOfBirth": "2000-12-22",
-          "nationality": "Belgium"
-        },
-        {
           "id": 145893,
           "name": "Arthur Theate",
           "position": "Defence",
@@ -6525,6 +6518,13 @@
           "name": "Charles De Ketelaere",
           "position": "Midfield",
           "dateOfBirth": "2001-03-10",
+          "nationality": "Belgium"
+        },
+        {
+          "id": 142075,
+          "name": "Maxim De Cuyper",
+          "position": "Midfield",
+          "dateOfBirth": "2000-12-22",
           "nationality": "Belgium"
         },
         {
@@ -21001,16 +21001,16 @@
   "meta": {
     "day": "2026-12-18",
     "provider": "football-data.org",
-    "infoFetchedAt": 1797518343519,
-    "rankingsFetchedAt": 1797581933731,
-    "fixturesFetchedAt": 1797581934015,
-    "standingsFetchedAt": 1797581934247,
-    "liveFetchedAt": 1797581934396,
-    "requestCount": 8,
+    "infoFetchedAt": 1797606830876,
+    "rankingsFetchedAt": 1797606838250,
+    "fixturesFetchedAt": 1797606838512,
+    "standingsFetchedAt": 1797606838668,
+    "liveFetchedAt": 1797606838800,
+    "requestCount": 14,
     "dailyLimit": 50,
-    "generatedAt": 1797581934403,
-    "fetchedAt": 1797581934396,
-    "nextRefreshAt": 1797582054396,
+    "generatedAt": 1797606838805,
+    "fetchedAt": 1797606838800,
+    "nextRefreshAt": 1797606958800,
     "warning": ""
   }
 }
