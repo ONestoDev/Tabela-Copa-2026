@@ -21002,15 +21002,15 @@
     "day": "2026-12-28",
     "provider": "football-data.org",
     "infoFetchedAt": 1798401957846,
-    "rankingsFetchedAt": 1798437121136,
-    "fixturesFetchedAt": 1798437121427,
-    "standingsFetchedAt": 1798437121673,
-    "liveFetchedAt": 1798437121869,
-    "requestCount": 4,
+    "rankingsFetchedAt": 1798473180837,
+    "fixturesFetchedAt": 1798473181082,
+    "standingsFetchedAt": 1798473181205,
+    "liveFetchedAt": 1798473181368,
+    "requestCount": 8,
     "dailyLimit": 50,
-    "generatedAt": 1798437121874,
-    "fetchedAt": 1798437121869,
-    "nextRefreshAt": 1798437241869,
+    "generatedAt": 1798473181373,
+    "fetchedAt": 1798473181368,
+    "nextRefreshAt": 1798473301368,
     "warning": ""
   }
 }
